@@ -4,7 +4,7 @@
 
 ## Скачать версию 0.3.0
 
-- [Все плагины VST3 одним архивом](https://github.com/Alexashin/AudioLab/releases/download/v0.3.0/AudioLab-0.3.0-VST3-win64.zip), около 510 МБ
+- [Все плагины VST3 одним архивом](https://github.com/Alexashin/AudioLab/releases/download/v0.3.0/AudioLab-0.3.0-VST3-win64.zip), около 560 МБ
 - [Описание всех плагинов, PDF](https://github.com/Alexashin/AudioLab/releases/download/v0.3.0/AudioLab-0.3.0-guide.pdf)
 - Все версии и файлы: [Releases](https://github.com/Alexashin/AudioLab/releases)
 
