@@ -1,0 +1,3 @@
+Basic Pitch, Copyright 2022 Spotify AB. ONNX model, distributed unmodified.
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+This product includes software developed at Spotify AB (http://www.spotify.com/).
