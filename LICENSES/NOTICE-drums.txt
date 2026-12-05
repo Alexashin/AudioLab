@@ -1,0 +1,3 @@
+drums.onnx: drum onset network trained for this project (tools/ml/drum_ml.py) on a subset of the
+Expanded Groove MIDI Dataset (E-GMD), Google LLC, licensed under Creative Commons Attribution 4.0:
+https://creativecommons.org/licenses/by/4.0/  Dataset: https://magenta.tensorflow.org/datasets/e-gmd
